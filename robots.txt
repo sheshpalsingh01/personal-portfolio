@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sheshpalsingh01.github.io/personal-portfolio/sitemap.xml
